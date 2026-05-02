@@ -1,0 +1,10 @@
+serveo.txt
+tunnel.txt
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+.env
+venv/
+backend/venv/
+groomguard_app/node_modules/
